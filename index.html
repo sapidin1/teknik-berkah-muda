@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teknik Berkah Muda — Jasa Listrik, Instalasi &amp; Las | Jakarta Barat &amp; Tangerang</title>
+<meta name="description" content="Teknik Berkah Muda: jasa pasang listrik, perbaikan instalasi, dan las di Jakarta Barat &amp; Tangerang. Dikerjakan anak muda lulusan STM &amp; perguruan tinggi. Pesan mudah lewat WhatsApp.">
+<style>
+:root{
+  --biru:#0b4f8a; --biru-tua:#073a66; --kuning:#f5b301; --hijau:#25d366;
+  --teks:#1c2733; --abu:#5b6b7a; --latar:#f4f7fa; --putih:#fff; --garis:#dbe4ec;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--teks);background:var(--latar);line-height:1.55}
+a{color:var(--biru);text-decoration:none}
+img,svg{max-width:100%}
+.bungkus{max-width:1080px;margin:0 auto;padding:0 16px}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:var(--biru-tua);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.header-isi{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;line-height:1.2}
+.logo .ikon{background:var(--kuning);color:var(--biru-tua);width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:1.3rem;flex:none}
+.logo small{display:block;font-weight:500;font-size:.72rem;color:#cfe2f2}
+nav{display:none;gap:20px}
+nav a{color:#e8f2fa;font-weight:600;font-size:.95rem}
+.btn{display:inline-block;border:none;cursor:pointer;font-weight:700;border-radius:999px;padding:12px 22px;font-size:1rem;text-align:center;transition:transform .1s ease,opacity .1s ease}
+.btn:active{transform:scale(.98)}
+.btn-wa{background:var(--hijau);color:#06351a}
+.btn-kuning{background:var(--kuning);color:var(--biru-tua)}
+.btn-garis{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn-kecil{padding:9px 16px;font-size:.9rem}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,var(--biru) 0%,var(--biru-tua) 100%);color:#fff;padding:44px 0 52px}
+.hero h1{font-size:2rem;line-height:1.18;margin-bottom:12px}
+.hero h1 .sorot{color:var(--kuning)}
+.hero p{font-size:1.05rem;color:#dcebf7;max-width:640px;margin-bottom:22px}
+.hero-tombol{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.hero-poin{display:grid;gap:10px}
+.hero-poin div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:12px 14px;font-size:.95rem}
+.hero-poin b{color:var(--kuning)}
+
+/* Bagian umum */
+section{padding:44px 0}
+.judul{font-size:1.55rem;margin-bottom:8px;color:var(--biru-tua)}
+.subjudul{color:var(--abu);margin-bottom:24px;max-width:680px}
+.kartu-grid{display:grid;gap:14px}
+.kartu{background:var(--putih);border:1px solid var(--garis);border-radius:var(--radius);padding:20px}
+.kartu .ikon-besar{font-size:2rem;margin-bottom:10px}
+.kartu h3{margin-bottom:6px;color:var(--biru-tua)}
+.kartu p{color:var(--abu);font-size:.95rem}
+.kartu ul{margin:10px 0 0 18px;color:var(--abu);font-size:.93rem}
+
+/* Daftar harga */
+.harga-kartu{background:var(--putih);border:1px solid var(--garis);border-radius:var(--radius);padding:20px}
+.harga-kartu h3{margin-bottom:12px;color:var(--biru-tua)}
+.harga-baris{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--garis);font-size:.95rem}
+.harga-baris:last-child{border-bottom:none;padding-bottom:0}
+.harga-baris .nama{color:#33424f}
+.harga-baris .nama small{display:block;color:var(--abu);font-size:.83rem}
+.harga-baris .nilai{font-weight:800;color:var(--biru);white-space:nowrap;text-align:right}
+.harga-baris .nilai small{display:block;font-weight:600;color:var(--abu);font-size:.78rem}
+.harga-baris .nilai.gratis{color:#0d6e3f}
+
+/* Cara kerja */
+.langkah{display:grid;gap:14px;counter-reset:langkah}
+.langkah .kartu{position:relative;padding-left:70px}
+.langkah .nomor{position:absolute;left:18px;top:18px;width:38px;height:38px;border-radius:50%;background:var(--kuning);color:var(--biru-tua);font-weight:800;display:grid;place-items:center;font-size:1.1rem}
+
+/* Wilayah */
+.wilayah{background:var(--putih);border-top:1px solid var(--garis);border-bottom:1px solid var(--garis)}
+.chip-wrap{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.chip{background:#e8f2fa;color:var(--biru-tua);font-weight:700;border-radius:999px;padding:8px 16px;font-size:.95rem}
+.chip.segera{background:#fdf3d7;color:#7a5b00}
+
+/* Formulir */
+form{background:var(--putih);border:1px solid var(--garis);border-radius:var(--radius);padding:22px;display:grid;gap:14px}
+label{font-weight:700;font-size:.93rem;display:block;margin-bottom:5px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--garis);border-radius:10px;font:inherit;font-size:1rem;background:#fbfdff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--biru);border-color:var(--biru)}
+textarea{min-height:96px;resize:vertical}
+.catatan{font-size:.86rem;color:var(--abu)}
+.dua-kolom{display:grid;gap:28px}
+
+/* Pekerja */
+.pekerja{background:linear-gradient(160deg,#0d6e3f,#084d2b);color:#fff}
+.pekerja .judul{color:#fff}
+.pekerja .subjudul{color:#cdeeda}
+.pekerja .kartu{color:var(--teks)}
+.bagi-hasil{display:flex;gap:0;border-radius:var(--radius);overflow:hidden;margin:6px 0 16px;font-weight:800;text-align:center}
+.bagi-hasil .pekerja-bagian{background:var(--kuning);color:var(--biru-tua);flex:7;padding:16px 8px}
+.bagi-hasil .penyedia-bagian{background:#e8f2fa;color:var(--biru-tua);flex:3;padding:16px 8px}
+.bagi-hasil span{display:block;font-size:1.7rem;line-height:1.1}
+.bagi-hasil small{font-weight:600;font-size:.8rem}
+
+/* FAQ */
+details{background:var(--putih);border:1px solid var(--garis);border-radius:var(--radius);padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;color:var(--biru-tua)}
+details p{margin-top:10px;color:var(--abu);font-size:.95rem}
+
+/* Tentang */
+.tentang-kotak{background:var(--putih);border-left:6px solid var(--kuning);border-radius:var(--radius);padding:24px}
+.tentang-kotak p{margin-bottom:12px;color:#33424f}
+.tentang-kotak p:last-child{margin-bottom:0}
+
+footer{background:var(--biru-tua);color:#cfe2f2;padding:34px 0 90px;font-size:.93rem}
+footer b{color:#fff}
+footer .kolom{display:grid;gap:20px}
+footer a{color:var(--kuning)}
+
+/* Tombol WA melayang */
+.wa-melayang{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--hijau);color:#06351a;font-weight:800;border-radius:999px;padding:14px 20px;box-shadow:0 6px 20px rgba(0,0,0,.28);display:flex;align-items:center;gap:8px}
+
+@media(min-width:720px){
+  nav{display:flex}
+  .hero h1{font-size:2.7rem}
+  .hero-poin{grid-template-columns:repeat(3,1fr)}
+  .kartu-grid{grid-template-columns:repeat(2,1fr)}
+  .kartu-grid.tiga{grid-template-columns:repeat(3,1fr)}
+  .langkah{grid-template-columns:repeat(2,1fr)}
+  .dua-kolom{grid-template-columns:1fr 1fr;align-items:start}
+  footer .kolom{grid-template-columns:2fr 1fr 1fr}
+  footer{padding-bottom:34px}
+}
+@media(min-width:1024px){
+  .kartu-grid{grid-template-columns:repeat(3,1fr)}
+  .langkah{grid-template-columns:repeat(4,1fr)}
+  .langkah .kartu{padding-left:20px;padding-top:70px}
+  .langkah .nomor{left:20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bungkus header-isi">
+    <a class="logo" href="#atas">
+      <span class="ikon" aria-hidden="true">⚡</span>
+      <span>Teknik Berkah Muda<small>Jasa Listrik • Instalasi • Las</small></span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#harga">Harga</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#wilayah">Wilayah</a>
+      <a href="#pekerja">Jadi Pekerja</a>
+      <a href="#tentang">Tentang Kami</a>
+    </nav>
+    <a class="btn btn-wa btn-kecil" href="#pesan">Pesan Jasa</a>
+  </div>
+</header>
+
+<main id="atas">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="bungkus">
+      <h1>Listrik bermasalah? Butuh tukang las?<br><span class="sorot">Anak muda kami siap datang.</span></h1>
+      <p>Teknik Berkah Muda melayani pasang listrik, perbaikan instalasi, dan jasa las di <b>Jakarta Barat &amp; Tangerang</b> — dikerjakan tenaga muda lulusan STM dan perguruan tinggi yang terampil dan bertanggung jawab.</p>
+      <div class="hero-tombol">
+        <a class="btn btn-wa" href="#pesan">📲 Pesan via WhatsApp</a>
+        <a class="btn btn-garis" href="#layanan">Lihat Layanan</a>
+      </div>
+      <div class="hero-poin">
+        <div><b>✔ Harga jelas di awal</b><br>Estimasi biaya disepakati sebelum pekerjaan dimulai.</div>
+        <div><b>✔ Tenaga terampil</b><br>Lulusan STM &amp; perguruan tinggi, dibimbing pengawas berpengalaman.</div>
+        <div><b>✔ Berkah untuk semua</b><br>Setiap pesanan Anda membuka lapangan kerja untuk anak muda.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LAYANAN -->
+  <section id="layanan">
+    <div class="bungkus">
+      <h2 class="judul">Layanan Kami</h2>
+      <p class="subjudul">Pekerjaan rumah, ruko, kos, dan kantor skala kecil–menengah. Belum menemukan kebutuhan Anda? Tanyakan saja lewat WhatsApp.</p>
+      <div class="kartu-grid">
+        <div class="kartu">
+          <div class="ikon-besar" aria-hidden="true">🔌</div>
+          <h3>Pasang Listrik Baru</h3>
+          <p>Instalasi listrik untuk rumah, ruko, dan bangunan baru.</p>
+          <ul>
+            <li>Tarik kabel &amp; jalur instalasi</li>
+            <li>Pasang MCB, box panel, dan grounding</li>
+            <li>Pasang stop kontak, saklar, dan lampu</li>
+          </ul>
+        </div>
+        <div class="kartu">
+          <div class="ikon-besar" aria-hidden="true">🛠️</div>
+          <h3>Perbaikan Instalasi Listrik</h3>
+          <p>Listrik sering jeglek, konslet, atau mati sebagian? Kami cari sumber masalahnya.</p>
+          <ul>
+            <li>Perbaikan korsleting &amp; kabel rusak</li>
+            <li>Ganti MCB, saklar, dan stop kontak</li>
+            <li>Tambah titik lampu &amp; stop kontak</li>
+          </ul>
+        </div>
+        <div class="kartu">
+          <div class="ikon-besar" aria-hidden="true">🔥</div>
+          <h3>Jasa Las</h3>
+          <p>Pengelasan dan pembuatan konstruksi besi sesuai kebutuhan.</p>
+          <ul>
+            <li>Pagar, teralis, dan kanopi</li>
+            <li>Rangka besi, rak, dan meja kerja</li>
+            <li>Perbaikan pagar &amp; konstruksi besi rusak</li>
+          </ul>
+        </div>
+        <div class="kartu">
+          <div class="ikon-besar" aria-hidden="true">💡</div>
+          <h3>Pemasangan Peralatan</h3>
+          <p>Bantu pasang peralatan rumah tangga dan perlengkapan ruangan.</p>
+          <ul>
+            <li>Lampu, kipas angin, dan exhaust fan</li>
+            <li>Bracket TV dan rak dinding</li>
+            <li>Water heater &amp; pompa air (instalasi listriknya)</li>
+          </ul>
+        </div>
+        <div class="kartu">
+          <div class="ikon-besar" aria-hidden="true">🏠</div>
+          <h3>Perbaikan Rumah Ringan</h3>
+          <p>Pekerjaan perbaikan kecil yang sering tertunda karena susah cari tukang.</p>
+          <ul>
+            <li>Perbaikan pintu, engsel, dan kunci</li>
+            <li>Tambal &amp; cat dinding skala kecil</li>
+            <li>Perbaikan atap bocor ringan</li>
+          </ul>
+        </div>
+        <div class="kartu">
+          <div class="ikon-besar" aria-hidden="true">📋</div>
+          <h3>Konsultasi &amp; Survei</h3>
+          <p>Ragu soal biaya atau cara pengerjaan? Ceritakan dulu kebutuhan Anda.</p>
+          <ul>
+            <li>Konsultasi gratis lewat WhatsApp</li>
+            <li>Estimasi biaya sebelum pengerjaan</li>
+            <li>Saran material yang aman &amp; awet</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAFTAR HARGA -->
+  <section id="harga" style="padding-top:0">
+    <div class="bungkus">
+      <h2 class="judul">Daftar Harga</h2>
+      <p class="subjudul">Semua harga di bawah adalah <b>harga mulai dari</b>. Harga akhir ditentukan setelah survey atau melihat foto lokasi, dan disepakati sebelum pekerjaan dimulai. Harga dapat berubah mengikuti harga material.</p>
+      <div class="dua-kolom" style="gap:14px">
+        <div class="harga-kartu">
+          <h3>🔌 Jasa Listrik</h3>
+          <div class="harga-baris"><span class="nama">Instalasi titik lampu / stop kontak<small>Jasa saja, material dihitung terpisah</small></span><span class="nilai">mulai Rp100.000<small>per titik</small></span></div>
+          <div class="harga-baris"><span class="nama">Pasang stop kontak / saklar / fitting</span><span class="nilai">mulai Rp60.000<small>per titik</small></span></div>
+          <div class="harga-baris"><span class="nama">Penarikan jalur baru AC</span><span class="nilai">mulai Rp500.000<small>per jalur</small></span></div>
+          <div class="harga-baris"><span class="nama">Cari &amp; perbaiki korsleting<small>1 jalur MCB</small></span><span class="nilai">mulai Rp750.000</span></div>
+          <div class="harga-baris"><span class="nama">Survey lokasi<small>Wilayah Jakarta Barat &amp; Tangerang terdekat, konfirmasi via admin</small></span><span class="nilai gratis">GRATIS</span></div>
+        </div>
+        <div class="harga-kartu">
+          <h3>🔥 Jasa Las <span style="font-weight:600;font-size:.85rem;color:var(--abu)">(sudah termasuk bahan)</span></h3>
+          <div class="harga-baris"><span class="nama">Kanopi besi</span><span class="nilai">mulai Rp400.000<small>per m²</small></span></div>
+          <div class="harga-baris"><span class="nama">Kanopi galvanis</span><span class="nilai">mulai Rp500.000<small>per m²</small></span></div>
+          <div class="harga-baris"><span class="nama">Pagar besi</span><span class="nilai">mulai Rp350.000<small>per m²</small></span></div>
+          <div class="harga-baris"><span class="nama">Pagar galvanis</span><span class="nilai">mulai Rp400.000<small>per m²</small></span></div>
+          <div class="harga-baris"><span class="nama">Perbaikan las kecil</span><span class="nilai">setelah foto / survey</span></div>
+        </div>
+      </div>
+      <p class="catatan" style="margin-top:14px">Catatan: material listrik (kabel, MCB, stop kontak, dll.) dihitung terpisah dari biaya jasa, kecuali pekerjaan las yang sudah termasuk bahan. Kirim foto lokasi ke admin untuk estimasi yang lebih tepat.</p>
+    </div>
+  </section>
+
+  <!-- CARA KERJA -->
+  <section id="cara-kerja" style="padding-top:0">
+    <div class="bungkus">
+      <h2 class="judul">Cara Kerja untuk Pelanggan</h2>
+      <p class="subjudul">Empat langkah sederhana, tanpa ribet.</p>
+      <div class="langkah">
+        <div class="kartu"><span class="nomor">1</span><h3>Ceritakan Kebutuhan</h3><p>Isi formulir pemesanan di bawah atau chat WhatsApp admin kami. Sertakan foto lokasi bila ada.</p></div>
+        <div class="kartu"><span class="nomor">2</span><h3>Terima Estimasi Biaya</h3><p>Admin membalas dengan estimasi biaya jasa dan kebutuhan material. Tidak ada biaya tersembunyi.</p></div>
+        <div class="kartu"><span class="nomor">3</span><h3>Jadwalkan Pengerjaan</h3><p>Sepakati hari dan jam. Pekerja kami datang tepat waktu dengan peralatan lengkap.</p></div>
+        <div class="kartu"><span class="nomor">4</span><h3>Bayar Setelah Beres</h3><p>Pekerjaan selesai dan Anda puas, barulah pembayaran dilakukan sesuai kesepakatan awal.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WILAYAH -->
+  <section id="wilayah" class="wilayah">
+    <div class="bungkus">
+      <h2 class="judul">Wilayah Layanan</h2>
+      <p class="subjudul">Saat ini kami melayani dua wilayah. Wilayah lain di Jabodetabek menyusul seiring bertambahnya pekerja kami.</p>
+      <div class="chip-wrap">
+        <span class="chip">📍 Jakarta Barat</span>
+        <span class="chip">📍 Tangerang</span>
+        <span class="chip segera">🕐 Jabodetabek — segera</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULIR PEMESANAN -->
+  <section id="pesan">
+    <div class="bungkus">
+      <h2 class="judul">Pesan Jasa Sekarang</h2>
+      <p class="subjudul">Isi formulir ini, lalu tekan tombol kirim — Anda akan diarahkan ke WhatsApp admin dengan pesan yang sudah terisi otomatis. Tinggal tekan kirim di WhatsApp.</p>
+      <form id="form-pesan" novalidate>
+        <div>
+          <label for="pesan-nama">Nama Anda *</label>
+          <input id="pesan-nama" type="text" placeholder="Contoh: Budi Santoso" required autocomplete="name">
+        </div>
+        <div>
+          <label for="pesan-wa">Nomor WhatsApp Anda *</label>
+          <input id="pesan-wa" type="tel" placeholder="Contoh: 081234567890" required autocomplete="tel" inputmode="tel">
+        </div>
+        <div>
+          <label for="pesan-alamat">Alamat / Wilayah *</label>
+          <input id="pesan-alamat" type="text" placeholder="Contoh: Cengkareng, Jakarta Barat" required>
+        </div>
+        <div>
+          <label for="pesan-jasa">Jenis Jasa *</label>
+          <select id="pesan-jasa" required>
+            <option value="">— Pilih jenis jasa —</option>
+            <option>Pasang listrik baru</option>
+            <option>Perbaikan instalasi listrik</option>
+            <option>Jasa las</option>
+            <option>Pemasangan peralatan</option>
+            <option>Perbaikan rumah ringan</option>
+            <option>Konsultasi / survei</option>
+            <option>Lainnya</option>
+          </select>
+        </div>
+        <div>
+          <label for="pesan-deskripsi">Ceritakan Kebutuhan Anda *</label>
+          <textarea id="pesan-deskripsi" placeholder="Contoh: Listrik rumah sering jeglek kalau AC dan kulkas nyala bersamaan. Mau dicek dan diperbaiki." required></textarea>
+        </div>
+        <button class="btn btn-wa" type="submit">📲 Kirim Pesanan via WhatsApp</button>
+        <p class="catatan">Data Anda hanya dipakai untuk keperluan pesanan ini dan tidak dibagikan ke pihak lain.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- PENDAFTARAN PEKERJA -->
+  <section id="pekerja" class="pekerja">
+    <div class="bungkus">
+      <h2 class="judul">Untuk Anak Muda: Bergabung Jadi Pekerja</h2>
+      <p class="subjudul">Baru lulus STM atau perguruan tinggi dan masih mencari kerja? Punya keahlian listrik, las, atau teknik lainnya? Di sini keahlianmu langsung jadi penghasilan.</p>
+
+      <div class="dua-kolom">
+        <div>
+          <div class="kartu" style="margin-bottom:14px">
+            <h3>Syarat Bergabung</h3>
+            <ul>
+              <li>Lulusan STM/SMK atau perguruan tinggi (jurusan teknik lebih diutamakan)</li>
+              <li>Punya keahlian dasar: listrik, las, atau perbaikan teknik</li>
+              <li>Jujur, disiplin, dan mau belajar di lapangan</li>
+              <li>Punya HP dengan WhatsApp aktif</li>
+              <li>Berdomisili di Jakarta Barat, Tangerang, atau sekitarnya</li>
+            </ul>
+          </div>
+          <div class="kartu">
+            <h3>Model Bagi Hasil — Transparan</h3>
+            <p style="margin-bottom:12px">Tidak ada gaji bulanan. Kamu dibayar <b>per pekerjaan selesai</b>, dengan pembagian yang jelas sejak awal:</p>
+            <div class="bagi-hasil" aria-label="Pembagian hasil: 70 persen pekerja, 30 persen penyedia jasa">
+              <div class="pekerja-bagian"><span>70%</span><small>untuk kamu, pekerja</small></div>
+              <div class="penyedia-bagian"><span>30%</span><small>penyedia jasa</small></div>
+            </div>
+            <ul>
+              <li>Contoh: pekerjaan Rp500.000 → kamu terima <b>Rp350.000</b></li>
+              <li>Bagian 30% untuk biaya operasional, promosi, dan penjaminan kualitas</li>
+              <li>Kamu bebas menerima atau menolak pesanan yang ditawarkan</li>
+              <li>Semakin rajin dan bagus hasil kerjamu, semakin banyak pesanan untukmu</li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="form-pekerja" novalidate aria-label="Formulir pendaftaran pekerja">
+          <div>
+            <label for="kerja-nama">Nama Lengkap *</label>
+            <input id="kerja-nama" type="text" placeholder="Nama sesuai KTP" required autocomplete="name">
+          </div>
+          <div>
+            <label for="kerja-wa">Nomor WhatsApp Aktif *</label>
+            <input id="kerja-wa" type="tel" placeholder="Contoh: 081234567890" required autocomplete="tel" inputmode="tel">
+          </div>
+          <div>
+            <label for="kerja-pendidikan">Pendidikan Terakhir *</label>
+            <select id="kerja-pendidikan" required>
+              <option value="">— Pilih pendidikan —</option>
+              <option>STM / SMK</option>
+              <option>Diploma (D3)</option>
+              <option>Sarjana (S1)</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div>
+            <label for="kerja-jurusan">Jurusan / Sekolah / Kampus</label>
+            <input id="kerja-jurusan" type="text" placeholder="Contoh: Teknik Listrik, SMKN 1 Tangerang">
+          </div>
+          <div>
+            <label for="kerja-keahlian">Keahlian Utama *</label>
+            <select id="kerja-keahlian" required>
+              <option value="">— Pilih keahlian —</option>
+              <option>Instalasi &amp; perbaikan listrik</option>
+              <option>Las / konstruksi besi</option>
+              <option>Listrik dan las</option>
+              <option>Teknik lainnya</option>
+            </select>
+          </div>
+          <div>
+            <label for="kerja-domisili">Domisili *</label>
+            <input id="kerja-domisili" type="text" placeholder="Contoh: Kosambi, Tangerang" required>
+          </div>
+          <div>
+            <label for="kerja-pengalaman">Pengalaman (singkat saja)</label>
+            <textarea id="kerja-pengalaman" placeholder="Contoh: PKL di bengkel las 6 bulan, bisa las listrik dasar dan instalasi rumah."></textarea>
+          </div>
+          <button class="btn btn-kuning" type="submit">📲 Daftar via WhatsApp</button>
+          <p class="catatan">Setelah mendaftar, admin akan menghubungimu untuk perkenalan dan penjelasan cara kerja. Pendaftaran gratis, tanpa biaya apa pun.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG KAMI -->
+  <section id="tentang">
+    <div class="bungkus">
+      <h2 class="judul">Tentang Kami</h2>
+      <p class="subjudul">Usaha jasa yang lahir dari keinginan membuka jalan rezeki untuk generasi muda.</p>
+      <div class="tentang-kotak">
+        <p><b>Teknik Berkah Muda</b> berawal dari keprihatinan sederhana: banyak anak lulusan STM dan perguruan tinggi yang terampil, tetapi masih menganggur karena tidak punya akses ke pelanggan. Di sisi lain, banyak warga kesulitan mencari tukang listrik dan tukang las yang jujur dan bisa dipercaya.</p>
+        <p>Kami menjembatani keduanya. Pelanggan mendapat jasa teknik yang jelas harganya dan terjamin kualitasnya. Anak muda mendapat pekerjaan nyata, penghasilan yang adil — <b>70% hasil pekerjaan untuk pekerja</b> — dan pengalaman lapangan untuk masa depannya.</p>
+        <p>Usaha ini dikelola secara kekeluargaan: pesanan dan jadwal diatur admin kami, kualitas pekerjaan dijaga pengawas berpengalaman. Kami mulai dari <b>Jakarta Barat dan Tangerang</b>, dan bertekad tumbuh ke seluruh Jabodetabek — satu pesanan, satu anak muda bekerja, satu keberkahan pada satu waktu.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="bungkus">
+      <h2 class="judul">Pertanyaan yang Sering Ditanya</h2>
+      <p class="subjudul">Belum terjawab? Tanyakan langsung ke admin lewat WhatsApp.</p>
+      <details>
+        <summary>Berapa biaya jasa di Teknik Berkah Muda?</summary>
+        <p>Biaya tergantung jenis dan skala pekerjaan. Ceritakan kebutuhan Anda lewat formulir atau WhatsApp, admin akan memberi estimasi biaya jasa dan material sebelum pengerjaan dimulai. Harga disepakati di awal, tidak berubah di tengah jalan tanpa persetujuan Anda.</p>
+      </details>
+      <details>
+        <summary>Apakah material disediakan pelanggan atau dari kami?</summary>
+        <p>Bisa keduanya. Anda boleh menyiapkan material sendiri, atau titip belikan ke kami dengan nota pembelian yang transparan. Admin akan menyarankan pilihan yang paling hemat dan aman untuk pekerjaan Anda.</p>
+      </details>
+      <details>
+        <summary>Wilayah mana saja yang dilayani?</summary>
+        <p>Saat ini Jakarta Barat dan Tangerang. Kami sedang menyiapkan pekerja untuk wilayah Jabodetabek lainnya — silakan tetap bertanya, siapa tahu wilayah Anda sudah bisa kami jangkau.</p>
+      </details>
+      <details>
+        <summary>Bagaimana cara membayar?</summary>
+        <p>Pembayaran dilakukan setelah pekerjaan selesai dan Anda puas, sesuai kesepakatan awal. Cara pembayaran (tunai atau transfer) dibicarakan dengan admin saat pemesanan.</p>
+      </details>
+      <details>
+        <summary>Saya lulusan STM, bagaimana cara bergabung jadi pekerja?</summary>
+        <p>Isi formulir pendaftaran pekerja di halaman ini, lalu kirim via WhatsApp. Admin akan menghubungimu untuk perkenalan. Modelnya bagi hasil per pekerjaan: 70% untukmu, 30% untuk penyedia jasa, tanpa gaji bulanan dan tanpa biaya pendaftaran.</p>
+      </details>
+      <details>
+        <summary>Apakah ada garansi pekerjaan?</summary>
+        <p>Kami menjaga kualitas lewat pengawas berpengalaman. Bila hasil pekerjaan kami bermasalah dalam masa yang disepakati saat pemesanan, hubungi admin — kami akan datang memeriksa dan memperbaikinya.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="bungkus kolom">
+    <div>
+      <b>⚡ Teknik Berkah Muda</b>
+      <p style="margin-top:8px">Jasa pasang listrik, perbaikan instalasi, dan las — dikerjakan anak muda lulusan STM &amp; perguruan tinggi. Membuka lapangan kerja, melayani dengan berkah.</p>
+    </div>
+    <div>
+      <b>Layanan</b>
+      <p style="margin-top:8px">Pasang Listrik<br>Perbaikan Instalasi<br>Jasa Las<br>Perbaikan Rumah Ringan</p>
+    </div>
+    <div>
+      <b>Hubungi Kami</b>
+      <p style="margin-top:8px">📍 Jakarta Barat &amp; Tangerang<br>
+      📲 WhatsApp Admin:<br><a id="footer-wa" href="#pesan">Chat Admin</a><br>
+      🕐 Setiap hari, jam kerja</p>
+    </div>
+  </div>
+  <div class="bungkus" style="margin-top:24px;border-top:1px solid rgba(255,255,255,.15);padding-top:16px">
+    © <span id="tahun"></span> Teknik Berkah Muda. Seluruh hak cipta dilindungi.
+  </div>
+</footer>
+
+<a class="wa-melayang" id="wa-melayang" href="#pesan" aria-label="Chat WhatsApp admin">💬 Chat Admin</a>
+
+<script>
+// ============================================================
+// NOMOR WHATSAPP ADMIN — GANTI NOMOR DI BAWAH INI
+// Format: kode negara + nomor, tanpa tanda + dan tanpa spasi.
+// Contoh nomor 0812-3456-7890 ditulis: "6281234567890"
+// ============================================================
+var NOMOR_WA_ADMIN = "6287814065234"; // <-- PLACEHOLDER, wajib diganti nomor admin asli
+
+function bukaWhatsApp(pesan) {
+  var url = "https://wa.me/" + NOMOR_WA_ADMIN + "?text=" + encodeURIComponent(pesan);
+  window.open(url, "_blank");
+}
+
+function ambil(id) {
+  return document.getElementById(id).value.trim();
+}
+
+function wajibTerisi(id, namaKolom) {
+  if (!ambil(id)) {
+    alert("Mohon isi kolom: " + namaKolom);
+    document.getElementById(id).focus();
+    return false;
+  }
+  return true;
+}
+
+// Formulir pemesanan pelanggan
+document.getElementById("form-pesan").addEventListener("submit", function (e) {
+  e.preventDefault();
+  if (!wajibTerisi("pesan-nama", "Nama Anda")) return;
+  if (!wajibTerisi("pesan-wa", "Nomor WhatsApp Anda")) return;
+  if (!wajibTerisi("pesan-alamat", "Alamat / Wilayah")) return;
+  if (!wajibTerisi("pesan-jasa", "Jenis Jasa")) return;
+  if (!wajibTerisi("pesan-deskripsi", "Ceritakan Kebutuhan Anda")) return;
+
+  var pesan =
+    "Halo Admin Teknik Berkah Muda, saya mau pesan jasa.\n\n" +
+    "Nama: " + ambil("pesan-nama") + "\n" +
+    "No. WhatsApp: " + ambil("pesan-wa") + "\n" +
+    "Alamat/Wilayah: " + ambil("pesan-alamat") + "\n" +
+    "Jenis jasa: " + ambil("pesan-jasa") + "\n" +
+    "Kebutuhan: " + ambil("pesan-deskripsi") + "\n\n" +
+    "Mohon info estimasi biaya dan jadwalnya. Terima kasih.";
+  bukaWhatsApp(pesan);
+});
+
+// Formulir pendaftaran pekerja
+document.getElementById("form-pekerja").addEventListener("submit", function (e) {
+  e.preventDefault();
+  if (!wajibTerisi("kerja-nama", "Nama Lengkap")) return;
+  if (!wajibTerisi("kerja-wa", "Nomor WhatsApp Aktif")) return;
+  if (!wajibTerisi("kerja-pendidikan", "Pendidikan Terakhir")) return;
+  if (!wajibTerisi("kerja-keahlian", "Keahlian Utama")) return;
+  if (!wajibTerisi("kerja-domisili", "Domisili")) return;
+
+  var pesan =
+    "Halo Admin Teknik Berkah Muda, saya mau daftar jadi pekerja.\n\n" +
+    "Nama: " + ambil("kerja-nama") + "\n" +
+    "No. WhatsApp: " + ambil("kerja-wa") + "\n" +
+    "Pendidikan: " + ambil("kerja-pendidikan") + "\n" +
+    "Jurusan/Sekolah/Kampus: " + (ambil("kerja-jurusan") || "-") + "\n" +
+    "Keahlian utama: " + ambil("kerja-keahlian") + "\n" +
+    "Domisili: " + ambil("kerja-domisili") + "\n" +
+    "Pengalaman: " + (ambil("kerja-pengalaman") || "-") + "\n\n" +
+    "Saya paham modelnya bagi hasil 70% pekerja / 30% penyedia jasa, dibayar per pekerjaan selesai, tanpa gaji bulanan. Mohon info langkah selanjutnya. Terima kasih.";
+  bukaWhatsApp(pesan);
+});
+
+// Tombol chat melayang & footer langsung ke WhatsApp admin
+var pesanSapa = "Halo Admin Teknik Berkah Muda, saya mau bertanya tentang layanan jasa Anda.";
+var tautanSapa = "https://wa.me/" + NOMOR_WA_ADMIN + "?text=" + encodeURIComponent(pesanSapa);
+document.getElementById("wa-melayang").href = tautanSapa;
+document.getElementById("wa-melayang").target = "_blank";
+document.getElementById("wa-melayang").rel = "noopener";
+document.getElementById("footer-wa").href = tautanSapa;
+document.getElementById("footer-wa").target = "_blank";
+document.getElementById("footer-wa").rel = "noopener";
+
+document.getElementById("tahun").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
