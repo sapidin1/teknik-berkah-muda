@@ -371,49 +371,69 @@ footer a{color:var(--kuning)}
           </div>
         </div>
 
-        <form id="form-pekerja" novalidate aria-label="Formulir pendaftaran pekerja">
+        <form id="form-pekerja" novalidate aria-label="Formulir CV pendaftaran pekerja">
+          <div>
+            <h3 style="color:var(--biru-tua)">Formulir CV Pekerja</h3>
+            <p class="catatan">Isi lengkap seperti CV singkat. Saat dikirim, isianmu tersusun rapi dan langsung masuk ke WhatsApp admin.</p>
+          </div>
           <div>
             <label for="kerja-nama">Nama Lengkap *</label>
             <input id="kerja-nama" type="text" placeholder="Nama sesuai KTP" required autocomplete="name">
           </div>
           <div>
-            <label for="kerja-wa">Nomor WhatsApp Aktif *</label>
+            <label for="kerja-wa">Nomor WhatsApp *</label>
             <input id="kerja-wa" type="tel" placeholder="Contoh: 081234567890" required autocomplete="tel" inputmode="tel">
           </div>
           <div>
             <label for="kerja-pendidikan">Pendidikan Terakhir *</label>
             <select id="kerja-pendidikan" required>
               <option value="">— Pilih pendidikan —</option>
-              <option>STM / SMK</option>
-              <option>Diploma (D3)</option>
-              <option>Sarjana (S1)</option>
+              <option>SMA / STM / SMK</option>
+              <option>D3</option>
+              <option>S1</option>
               <option>Lainnya</option>
             </select>
           </div>
           <div>
-            <label for="kerja-jurusan">Jurusan / Sekolah / Kampus</label>
-            <input id="kerja-jurusan" type="text" placeholder="Contoh: Teknik Listrik, SMKN 1 Tangerang">
+            <label for="kerja-jurusan">Jurusan</label>
+            <input id="kerja-jurusan" type="text" placeholder="Contoh: Teknik Instalasi Tenaga Listrik">
           </div>
           <div>
             <label for="kerja-keahlian">Keahlian Utama *</label>
             <select id="kerja-keahlian" required>
               <option value="">— Pilih keahlian —</option>
-              <option>Instalasi &amp; perbaikan listrik</option>
-              <option>Las / konstruksi besi</option>
-              <option>Listrik dan las</option>
-              <option>Teknik lainnya</option>
+              <option>Listrik instalasi</option>
+              <option>Perbaikan instalasi</option>
+              <option>Las</option>
+              <option>Lainnya</option>
             </select>
           </div>
           <div>
-            <label for="kerja-domisili">Domisili *</label>
+            <label for="kerja-pengalaman">Pengalaman Kerja</label>
+            <textarea id="kerja-pengalaman" placeholder="Ceritakan singkat: pernah kerja/PKL di mana, berapa lama, pekerjaan apa saja yang sudah bisa kamu kerjakan. Contoh: PKL di bengkel las 6 bulan, bisa las listrik dasar dan instalasi rumah."></textarea>
+          </div>
+          <div>
+            <label for="kerja-domisili">Wilayah Domisili *</label>
             <input id="kerja-domisili" type="text" placeholder="Contoh: Kosambi, Tangerang" required>
           </div>
           <div>
-            <label for="kerja-pengalaman">Pengalaman (singkat saja)</label>
-            <textarea id="kerja-pengalaman" placeholder="Contoh: PKL di bengkel las 6 bulan, bisa las listrik dasar dan instalasi rumah."></textarea>
+            <label for="kerja-kendaraan">Punya Kendaraan Sendiri? *</label>
+            <select id="kerja-kendaraan" required>
+              <option value="">— Pilih —</option>
+              <option>Ya</option>
+              <option>Tidak</option>
+            </select>
           </div>
-          <button class="btn btn-kuning" type="submit">📲 Daftar via WhatsApp</button>
-          <p class="catatan">Setelah mendaftar, admin akan menghubungimu untuk perkenalan dan penjelasan cara kerja. Pendaftaran gratis, tanpa biaya apa pun.</p>
+          <div>
+            <label for="kerja-alat">Punya Alat Kerja Sendiri? *</label>
+            <select id="kerja-alat" required>
+              <option value="">— Pilih —</option>
+              <option>Ya</option>
+              <option>Tidak</option>
+            </select>
+          </div>
+          <button class="btn btn-kuning" type="submit">📲 Kirim CV via WhatsApp</button>
+          <p class="catatan">Setelah CV terkirim, admin akan menghubungimu untuk perkenalan dan penjelasan cara kerja. Pendaftaran gratis, tanpa biaya apa pun.</p>
         </form>
       </div>
     </div>
@@ -536,24 +556,30 @@ document.getElementById("form-pesan").addEventListener("submit", function (e) {
   bukaWhatsApp(pesan);
 });
 
-// Formulir pendaftaran pekerja
+// Formulir CV pendaftaran pekerja
 document.getElementById("form-pekerja").addEventListener("submit", function (e) {
   e.preventDefault();
   if (!wajibTerisi("kerja-nama", "Nama Lengkap")) return;
-  if (!wajibTerisi("kerja-wa", "Nomor WhatsApp Aktif")) return;
+  if (!wajibTerisi("kerja-wa", "Nomor WhatsApp")) return;
   if (!wajibTerisi("kerja-pendidikan", "Pendidikan Terakhir")) return;
   if (!wajibTerisi("kerja-keahlian", "Keahlian Utama")) return;
-  if (!wajibTerisi("kerja-domisili", "Domisili")) return;
+  if (!wajibTerisi("kerja-domisili", "Wilayah Domisili")) return;
+  if (!wajibTerisi("kerja-kendaraan", "Punya Kendaraan Sendiri")) return;
+  if (!wajibTerisi("kerja-alat", "Punya Alat Kerja Sendiri")) return;
 
   var pesan =
-    "Halo Admin Teknik Berkah Muda, saya mau daftar jadi pekerja.\n\n" +
-    "Nama: " + ambil("kerja-nama") + "\n" +
+    "CV PENDAFTARAN PEKERJA — TEKNIK BERKAH MUDA\n" +
+    "--------------------------------\n" +
+    "Nama lengkap: " + ambil("kerja-nama") + "\n" +
     "No. WhatsApp: " + ambil("kerja-wa") + "\n" +
-    "Pendidikan: " + ambil("kerja-pendidikan") + "\n" +
-    "Jurusan/Sekolah/Kampus: " + (ambil("kerja-jurusan") || "-") + "\n" +
+    "Pendidikan terakhir: " + ambil("kerja-pendidikan") + "\n" +
+    "Jurusan: " + (ambil("kerja-jurusan") || "-") + "\n" +
     "Keahlian utama: " + ambil("kerja-keahlian") + "\n" +
-    "Domisili: " + ambil("kerja-domisili") + "\n" +
-    "Pengalaman: " + (ambil("kerja-pengalaman") || "-") + "\n\n" +
+    "Pengalaman kerja: " + (ambil("kerja-pengalaman") || "-") + "\n" +
+    "Wilayah domisili: " + ambil("kerja-domisili") + "\n" +
+    "Punya kendaraan sendiri: " + ambil("kerja-kendaraan") + "\n" +
+    "Punya alat kerja sendiri: " + ambil("kerja-alat") + "\n" +
+    "--------------------------------\n" +
     "Saya paham modelnya bagi hasil 70% pekerja / 30% penyedia jasa, dibayar per pekerjaan selesai, tanpa gaji bulanan. Mohon info langkah selanjutnya. Terima kasih.";
   bukaWhatsApp(pesan);
 });
